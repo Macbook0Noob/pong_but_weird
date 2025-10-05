@@ -1,0 +1,18 @@
+All the code created in 24 hours at SFU Stormhacks 2025.
+Team: Philip Jeon, David Choi, Leo Li, Eric Yang
+
+This is a Pong game, but made to be extremely and hilariously overcomplicated and overengineered as possible.
+
+Supports 2 players, player one on the left and player two on the right
+
+New gimmicks to the Pong gameplay:
+1. A full game rotation, where paddles move from left to right instead (W/Up arrow to move left, S/Down arrow to move right)
+2. The pong paddles become Flappy Bird themselves, requiring constant inputs to move the paddles up (W/Up arrow, S/Down arrow)
+3. The paddles become mini rockets, where they requiring holding the inputs to be launched upwards to hit the ball
+4. Regular pong gameplay, expect the player inputs are randomly swapped around for the loser
+5. The ball becomes a baseball, and requires constant parrying to hit it back upwards, but don't hit it too high!
+
+Extra details for no reason:
+1. Parrying system when you time the ball hit on the paddles (Left/Right shift keys for either player)
+2. An impact frame when a parry is done perfectly
+3. A spark system when the ball hits the paddle
