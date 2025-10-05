@@ -32,7 +32,7 @@ EVIL_PURPLE = (255, 0, 255, 255)
 warning = warningText.render("WARNING: Paddle Rotation Activated!", True, PURPLE)
 
 # Constant game control variables
-NEWGIMMICK = 0.6
+NEWGIMMICK = 0.33
 orientation = True
 
 # Basic parameters of the screen
